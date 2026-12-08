@@ -21,8 +21,6 @@ static int	ft_format(char specifier, va_list args)
 		count += ft_printchar(va_arg(args, int));
 	else if (specifier == 's')
 		count += ft_printstr(va_arg(args, char *));
-	else if (specifier == 'a')
-		count += ft_printstr("la frase que diga");
 	else if (specifier == 'p')
 		count += ft_printpointer(va_arg(args, unsigned long));
 	else if (specifier == 'd' || specifier == 'i')

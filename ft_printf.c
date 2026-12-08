@@ -6,7 +6,7 @@
 /*   By: ssaavedr <ssaavedr@student.42urduliz.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/01 13:29:27 by ssaavedr          #+#    #+#             */
-/*   Updated: 2026/11/17 13:42:07 by ssaavedr         ###   ########.fr       */
+/*   Updated: 2026/12/08 11:21:29 by ssaavedr         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ static int	ft_format(char specifier, va_list args)
 		count += ft_printchar(va_arg(args, int));
 	else if (specifier == 's')
 		count += ft_printstr(va_arg(args, char *));
+	else if (specifier == 'a')
+		count += ft_printstr("la frase que diga");
 	else if (specifier == 'p')
 		count += ft_printpointer(va_arg(args, unsigned long));
 	else if (specifier == 'd' || specifier == 'i')

@@ -114,7 +114,7 @@ Some details worth noting:
 
 - **`%d` / `%i`**: if the number is negative, `-` is printed and the value is converted to `long` before being negated. This is what makes `INT_MIN` work, since `-INT_MIN` does not fit in an `int`.
 - **`%u`**: reuses the same decimal routine as `%d`, taking an `unsigned int`.
-- **`%x` / `%X`**: take an `unsigned int`, passed to `ft_print_hexadecimal()` as an `unsigned long`.
+- **`%x` / `%X`**: take an `unsigned int`, passed to `ft_printhexadecimal()` as an `unsigned long`.
 - **`%p`**: the pointer is cast to `unsigned long` (wide enough to hold an address on 64-bit systems) and printed in lowercase hexadecimal prefixed by `0x`. A `NULL` pointer prints `(nil)`, matching glibc behaviour.
 - **`%s`**: a `NULL` string prints `(null)`, matching glibc behaviour.
 - **`%c`**: the argument is read as `int` (default argument promotion) and written as a single byte.
